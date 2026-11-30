@@ -3,66 +3,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cosmo-turbiks — Звуковая Лаборатория</title>
+    <title>ГРОМ ТАНКОВ | Официальные новости</title>
     <style>
-        body {
-            background-color: #0a0510;
-            color: #fff;
-            font-family: 'Segoe UI', Arial, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            margin: 0;
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+        body { background: #0a0510; color: #fff; line-height: 1.6; }
+        
+        /* Шапка сайта */
+        header {
+            background: linear-gradient(135deg, #1a0a2e, #0a0510);
+            border-bottom: 3px solid #ffcc00;
             padding: 20px;
-        }
-        h1 {
-            color: #ffcc00;
-            text-shadow: 0 0 10px #ff6600;
             text-align: center;
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
         }
-        .sounds-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-            justify-content: center;
-            margin-top: 20px;
+        header h1 {
+            color: #ffcc00;
+            font-size: 36px;
+            text-shadow: 0 0 15px #ff6600;
+            text-transform: uppercase;
         }
-        .sound-card {
-            background: #1a0a2e;
+        header p { color: #00ffcc; font-weight: bold; margin-top: 5px; }
+        
+        /* Основной контент */
+        .container { max-width: 800px; margin: 20px auto; padding: 0 15px; }
+        
+        /* Карточка новости */
+        .news-card {
+            background: #160b28;
             border: 2px solid #5a3a8a;
             border-radius: 12px;
-            padding: 15px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            box-shadow: 0 0 15px rgba(90, 58, 138, 0.5);
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: transform 0.2s;
         }
-        .sound-card p {
-            margin: 0 0 10px 0;
+        .news-card:hover { transform: translateY(-3px); border-color: #ffcc00; }
+        
+        .news-date {
+            color: #ff8c00;
+            font-size: 14px;
             font-weight: bold;
-            color: #00ffcc;
+            margin-bottom: 10px;
+        }
+        .news-title {
+            color: #ffcc00;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        .news-text { color: #ccc; font-size: 16px; }
+        
+        /* Ссылки на проекты */
+        .links-box {
+            background: #1a0a2e;
+            border: 2px dashed #00ffcc;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .links-box h3 { color: #00ffcc; margin-bottom: 15px; }
+        .links-box a {
+            display: inline-block;
+            margin: 5px;
+            padding: 10px 20px;
+            background: linear-gradient(180deg, #4caf50, #1b5e20);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        .links-box a:hover { background: linear-gradient(180deg, #ffcc00, #ff6600); color: #000; }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid #333;
+            margin-top: 30px;
         }
     </style>
 </head>
 <body>
 
-    <h1>🚀 Cosmo-turbiks: Испытательный Полигон</h1>
-    
-    <div class="sounds-container">
-        <!-- Кнопка 1: Ваня -->
-        <div class="sound-card">
-            <p>Кнопка 1</p>
-            <iframe width="110" height="200" src="https://www.myinstants.com/instant/vania-zhirnyi-govnoed-3964/embed/" frameborder="0" scrolling="no"></iframe>
+    <header>
+        <h1>⚔️ ГРОМ ТАНКОВ ⚔️</h1>
+        <p>Официальный новостной портал ООО «ГРОМ ТАНКОВ»</p>
+    </header>
+
+    <div class="container">
+        <!-- Новость 1 -->
+        <div class="news-card">
+            <div class="news-date">30 Ноября 2026</div>
+            <div class="news-title">🚀 Запуск нового сайта!</div>
+            <div class="news-text">
+                Добро пожаловать на официальный сайт игры «Гром Танков»! Здесь мы будем публиковать все новости, обновления и анонсы. Добро пожаловать в нашу команду!
+            </div>
         </div>
 
-        <!-- Кнопка 2: Шахед -->
-        <div class="sound-card">
-            <p>Кнопка 2</p>
-            <iframe width="110" height="200" src="https://www.myinstants.com/instant/litit-shakhed-z-motorchikom-61527/embed/" frameborder="0" scrolling="no"></iframe>
+        <!-- Новость 2 -->
+        <div class="news-card">
+            <div class="news-date">28 Ноября 2026</div>
+            <div class="news-title">🎮 Скоро выйдет APK-версия игры</div>
+            <div class="news-text">
+                Мы работаем над созданием APK-файла для Android. Совсем скоро вы сможете скачать игру прямо на свой телефон и играть в любое время без интернета.
+            </div>
+        </div>
+
+        <!-- Новость 3 -->
+        <div class="news-card">
+            <div class="news-date">25 Ноября 2026</div>
+            <div class="news-title">🏆 Турнир 5x5 в разработке</div>
+            <div class="news-text">
+                Мы готовим масштабный турнир для наших игроков. Следите за новостями, чтобы не пропустить начало регистрации!
+            </div>
+        </div>
+
+        <!-- Блок с ссылками -->
+        <div class="links-box">
+            <h3>🔗 Наши проекты и соцсети</h3>
+            <a href="https://www.tiktok.com/@velevsky_countryballs" target="_blank">TikTok</a>
+            <a href="https://max.ru/join/FegdpTXuL2tyhAO2erWkE0u5NIBVVpYqk0fJjWDexsw" target="_blank">MAX-канал</a>
+            <a href="https://majidovmuhammad23774.github.io/Cosmo-turbiks/" target="_blank">Играть</a>
         </div>
     </div>
+
+    <footer>
+        © 2026 ООО «ГРОМ ТАНКОВ». Все права защищены. Разработчик: Мухаммад (PixelMuha77).
+    </footer>
 
 </body>
 </html>
